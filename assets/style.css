@@ -1,0 +1,22 @@
+/* Minimal functional CSS — only what the JS-driven UI needs to display
+   correctly. No colors, fonts, or animations. */
+
+/* add-review.php: only the active "pick existing / add new song" pane shows */
+.picker-pane { display: none; }
+.picker-pane.is-active { display: block; }
+
+/* dashboard.php: zoom overlay hidden until a record is clicked */
+.shelf-overlay { display: none; }
+.shelf-overlay.is-open {
+  display: flex;
+  position: fixed;
+  inset: 0;
+}
+
+/* add-review.php / review-details.php: delete-confirm popup */
+.confirm-overlay { display: none; }
+.confirm-overlay.is-open {
+  display: flex;
+  position: fixed;
+  inset: 0;
+}
